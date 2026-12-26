@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "example-mod",
+  "name": "Example Mod",
+  "version": "1.0.0",
+  "description": "A placeholder mod for testing a mod catalogue. It contains no real game content.",
+  "authors": ["Example Author"],
+  "license": "CC0-1.0",
+  "game_version": ">=0.1",
+  "items": [
+    { "kind": "ship", "id": "example-cruiser", "title": "Example Cruiser",
+      "attributes": { "era": [2370, 2380], "faction": "Example Fleet", "role": "cruiser" } },
+    { "kind": "ship", "id": "example-scout", "title": "Example Scout",
+      "attributes": { "era": [2370, 2380], "faction": "Example Fleet", "role": "scout" } },
+    { "kind": "scenario", "id": "example-patrol", "title": "Example Patrol" }
+  ]
+}
