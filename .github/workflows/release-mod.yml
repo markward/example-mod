@@ -1,0 +1,17 @@
+# Publishes the mod as a release whenever "version" in mod-manifest.json changes.
+name: Release mod
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write # to create the release
+concurrency: release-mod # one at a time, so two quick pushes cannot collide
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: markward/bc_dauntless_omc/actions/release-mod@6e7a6b4cd193bc5383fee06c5b9a983c66a9a793
+        with:
+          include: content

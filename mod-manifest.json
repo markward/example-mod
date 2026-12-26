@@ -2,7 +2,7 @@
   "format": 1,
   "id": "example-mod",
   "name": "Example Mod",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A placeholder mod for testing a mod catalogue. It contains no real game content.",
   "authors": ["Example Author"],
   "license": "CC0-1.0",
